@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>🌡️ Temperature Converter</h1>
+      <form id="calcTemp" onsubmit="calculateTemp(); return false;">
+        <input type="number" name="temp" id="temp" placeholder="Enter value" required>
+        
+        <select name="temp_diff" id="temp_diff">
+          <option value="cel">Celsius (°C)</option>
+          <option value="fah">Fahrenheit (°F)</option>
+          <option value="kel">Kelvin (K)</option>
+        </select>
+
+        <button type="submit" id="submit">Convert</button>
+      </form>
+      <div id="result"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
